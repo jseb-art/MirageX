@@ -1,0 +1,25 @@
+MIRAGEX · PRESENTACIÓN INTERACTIVA
+
+Versión actualizada a partir de Proyecto Productivo. .pdf.
+Incluye 22 diapositivas, respetando la dirección visual interactiva previamente aprobada y añadiendo el contenido de la presentación final.
+
+Para presentar
+1. Extrae la carpeta completa del archivo ZIP.
+2. Abre index.html con Chrome o Edge.
+3. Avanza con flechas, controles inferiores o deslizando en pantalla táctil.
+4. Usa Pantalla completa o la tecla F; pausa o reanuda las animaciones con Movimiento.
+
+Interacción
+- Cada tarjeta de servicio muestra su imagen PNG independiente.
+- En Clientes, selecciona un sector para cambiar imagen y descripción.
+- En Propuesta de valor, selecciona AV, GR o DI para explorar el universo de marca.
+- En DOFA, D/O/F/A permanecen visibles. Selecciona DO, FA o DA y una tarjeta de estrategia para iluminar el cruce y ver su recorrido gráfico.
+- Navega con las flechas, el índice superior o las teclas de página.
+
+Cifras y fuentes
+- Las cifras externas de mercado y energía incluyen enlaces a sus fuentes originales.
+- Las cifras financieras se presentan como estimaciones y supuestos; no son resultados históricos.
+- La presentación funciona localmente; los enlaces a fuentes requieren conexión a internet.
+
+Conserva la carpeta assets junto a index.html. No requiere instalar programas.
+Incluye 12 imágenes PNG individuales para servicios, 4 imágenes para segmentos de clientes, logos originales suministrados de Casa Manglar, Glyff Agency y Xnova360, y los archivos de marca de MirageX.
